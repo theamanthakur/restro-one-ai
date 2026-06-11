@@ -225,7 +225,7 @@ export default function CartPanel({ onBrowseMenu }) {
           <button
             onClick={() => navigate('/checkout')}
             className="w-full py-3 bg-rose-600 text-white rounded-xl font-bold text-sm hover:bg-rose-700 transition-all shadow-sm"
-            data-testid="checkout-btn"
+            data-testid="proceed-to-checkout"
           >
             Proceed to Checkout
           </button>
