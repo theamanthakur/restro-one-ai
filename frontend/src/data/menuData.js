@@ -46,6 +46,8 @@ export const CATEGORIES = [
   { id: 'coffee', name: 'Coffee', icon: 'Coffee' },
   { id: 'desserts', name: 'Desserts', icon: 'IceCream2' },
   { id: 'family-packs', name: 'Family Packs', icon: 'Users' },
+  { id: 'at99', name: '@ ₹99', icon: 'Tag' },
+  { id: 'combo-for-2', name: 'Combo for 2', icon: 'Heart' },
 ];
 
 const DOSA = "https://images.unsplash.com/photo-1743615467363-250466982515?crop=entropy&cs=srgb&fm=jpg&w=400&q=80";
@@ -121,7 +123,37 @@ export const MENU_ITEMS = [
   { id: 'fp-2', name: 'North Indian Family Platter', desc: 'Dal Makhani, Paneer Tikka, Biryani x2 plates, 4 Naans, Raita', price: 980, originalPrice: 1320, isVeg: true, category: 'family-packs', image: BIRYANI, rating: 4.9, isBestseller: true, offer: '26% OFF', serves: 4 },
   { id: 'fp-3', name: 'Momos Party Bucket', desc: '30 Momos (veg & chicken mix), 4 dipping sauces, 2 soups', price: 480, originalPrice: 650, isVeg: false, category: 'family-packs', image: MOMOS, rating: 4.7, isBestseller: false, offer: '26% OFF', serves: 4 },
   { id: 'fp-4', name: 'Mixed Grill Platter', desc: 'Paneer Tikka, Chicken Tikka, Seekh Kebab, Garlic Naan x4', price: 1100, originalPrice: 1500, isVeg: false, category: 'family-packs', image: PANEER, rating: 4.8, isBestseller: false, offer: '27% OFF', serves: 4 },
+
+  // @ ₹99 Meals
+  { id: 'at99-1', name: 'Masala Chai + Samosa', desc: 'Hot masala chai with 2 crispy samosas — classic evening snack', price: 99, originalPrice: 140, isVeg: true, category: 'at99', image: COFFEE_IMG, rating: 4.6, isBestseller: true, offer: '29% OFF' },
+  { id: 'at99-2', name: 'Vada Pav + Chai', desc: "Mumbai's iconic vada pav with a hot masala chai", price: 99, originalPrice: 130, isVeg: true, category: 'at99', image: PAV_BHAJI, rating: 4.5, isBestseller: false, offer: '24% OFF' },
+  { id: 'at99-3', name: 'Pani Puri Bowl (6 pcs)', desc: 'Six crispy puris with spiced potato filling and tangy tamarind water', price: 99, originalPrice: 130, isVeg: true, category: 'at99', image: PANI_PURI, rating: 4.7, isBestseller: true, offer: '24% OFF' },
+  { id: 'at99-4', name: 'Mini Dosa + Filter Coffee', desc: 'A crispy mini dosa with chutney and a hot South Indian filter coffee', price: 99, originalPrice: 150, isVeg: true, category: 'at99', image: DOSA, rating: 4.5, isBestseller: false, offer: '34% OFF' },
+  { id: 'at99-5', name: 'Bhel Puri + Lemonade', desc: 'Tangy bhel puri with fresh squeezed lemonade — a refreshing combo', price: 99, originalPrice: 140, isVeg: true, category: 'at99', image: PANI_PURI, rating: 4.4, isBestseller: false, offer: '29% OFF' },
+
+  // Combo for 2
+  { id: 'c2-1', name: 'Dosa Duo + Coffee for 2', desc: '2x Ghee Roast Dosas with chutneys & 2 Filter Coffees. Perfect morning combo!', price: 349, originalPrice: 460, isVeg: true, category: 'combo-for-2', image: DOSA, rating: 4.8, isBestseller: true, offer: '24% OFF', serves: 2 },
+  { id: 'c2-2', name: 'Momo Mania for 2', desc: '24 pcs mixed momos (veg + chicken) with 2 dipping sauces & a warm soup', price: 299, originalPrice: 400, isVeg: false, category: 'combo-for-2', image: MOMOS, rating: 4.7, isBestseller: true, offer: '25% OFF', serves: 2 },
+  { id: 'c2-3', name: 'Shawarma Date Night', desc: '2x Special Shawarma Wraps + 2 Cold Pressed Juices — romantic & delicious', price: 399, originalPrice: 540, isVeg: false, category: 'combo-for-2', image: SHAWARMA, rating: 4.6, isBestseller: false, offer: '26% OFF', serves: 2 },
+  { id: 'c2-4', name: 'Snack Lover\'s Duo', desc: 'Pav Bhaji + Pani Puri (6 pcs) + 2 Lemonades — the perfect evening snack combo', price: 249, originalPrice: 340, isVeg: true, category: 'combo-for-2', image: PAV_BHAJI, rating: 4.6, isBestseller: false, offer: '27% OFF', serves: 2 },
+  { id: 'c2-5', name: 'Sweet Endings for 2', desc: '2x Belgian Waffles with ice cream + 2 Cold Brew Coffees — indulge together', price: 449, originalPrice: 620, isVeg: true, category: 'combo-for-2', image: WAFFLES, rating: 4.9, isBestseller: true, offer: '28% OFF', serves: 2 },
 ];
+
+export const NUTRITION_DATA = {
+  'rec-1': { calories: 320, protein: 8, carbs: 45, fat: 12, fiber: 3, portion: '1 dosa (250g)', allergens: 'Gluten, Dairy', ingredients: 'Rice batter, urad dal, ghee, fresh chutneys, sambar', detailedDesc: 'Our signature Ghee Roast Dosa is made from overnight fermented rice-lentil batter, spread thin and roasted in premium ghee until perfectly golden and crispy.' },
+  'rec-2': { calories: 280, protein: 14, carbs: 32, fat: 10, fiber: 2, portion: '8 pieces (200g)', allergens: 'Gluten, May contain Egg', ingredients: 'Refined flour, cabbage, carrot, chilli, garlic, ginger, signature sauces', detailedDesc: 'Perfectly steamed dumplings tossed in our house chilli-garlic sauce with bell peppers and spring onion.' },
+  'rec-3': { calories: 380, protein: 16, carbs: 48, fat: 14, fiber: 6, portion: '1 bowl (300g)', allergens: 'Dairy', ingredients: 'Black lentils, cultured butter, cream, tomatoes, garlic, aromatic spices', detailedDesc: 'Slow-cooked for 18 hours on a wood fire, our Dal Makhani is the crown jewel of Gilded Yard — rich, buttery, and deeply complex.' },
+  'best-1': { calories: 420, protein: 6, carbs: 58, fat: 18, fiber: 2, portion: '2 waffles + 2 scoops (350g)', allergens: 'Gluten, Dairy, Egg', ingredients: 'Belgian waffle batter, 70% dark chocolate, artisan ice cream, fresh berries', detailedDesc: 'Crispy golden waffles topped with two scoops of house-made artisan ice cream and rich Belgian chocolate drizzle. Best enjoyed warm.' },
+  'best-2': { calories: 320, protein: 18, carbs: 22, fat: 16, fiber: 3, portion: '1 serving (250g)', allergens: 'Dairy', ingredients: 'Fresh paneer, yogurt, bell peppers, onion, tandoori spice blend, mustard oil', detailedDesc: 'Premium cottage cheese marinated overnight in spiced yogurt, grilled to perfection in our clay tandoor oven.' },
+  'best-3': { calories: 520, protein: 28, carbs: 65, fat: 14, fiber: 4, portion: '1 plate (400g)', allergens: 'Dairy', ingredients: 'Basmati rice, chicken, fried onions, saffron, star anise, kewra water, mint', detailedDesc: 'Aromatic long-grain basmati rice layered with tender spiced chicken, slow-cooked dum style with whole spices and fresh mint.' },
+  'best-4': { calories: 450, protein: 32, carbs: 28, fat: 22, fiber: 3, portion: '1 serving (300g)', allergens: 'Dairy', ingredients: 'Chicken, ripe tomatoes, cultured butter, cream, fenugreek, cardamom, ginger-garlic paste', detailedDesc: 'Tender chicken pieces in our velvety tomato-butter gravy, perfected with a secret blend of spices. Best paired with garlic naan.' },
+  'ni-1': { calories: 380, protein: 16, carbs: 48, fat: 14, fiber: 6, portion: '1 bowl (300g)', allergens: 'Dairy', ingredients: 'Black lentils, butter, cream, tomatoes, garlic, cumin', detailedDesc: 'Slow-cooked black dal with rich butter and cream, a Punjabi classic perfected in our kitchen.' },
+  'des-4': { calories: 480, protein: 5, carbs: 62, fat: 24, fiber: 2, portion: '1 cake + 1 scoop (220g)', allergens: 'Gluten, Dairy, Egg', ingredients: '70% Valrhona chocolate, butter, eggs, vanilla, artisan vanilla ice cream', detailedDesc: 'A warm, gooey chocolate lava cake with a molten dark chocolate center. Served with a scoop of vanilla ice cream.' },
+};
+
+export const ORDER_AGAIN_IDS = ['rec-1', 'rec-2', 'best-4', 'ni-6', 'sh-1'];
+export const MOST_ORDERED_IDS = ['best-3', 'best-4', 'ni-3', 'ch-2', 'des-1'];
+export const TODAYS_BEST_IDS = ['rec-3', 'best-1', 'ch-5', 'sh-4', 'des-4'];
 
 export const PARTY_PACKAGES = [
   {

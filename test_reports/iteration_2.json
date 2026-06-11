@@ -1,0 +1,55 @@
+{
+  "summary": "Frontend testing of all new features for Gilded Yard restaurant app. All 9 feature areas tested and working correctly.",
+  "backend_issues": {
+    "critical": [],
+    "minor": []
+  },
+  "frontend_issues": {
+    "ui_bugs": [
+      {
+        "component": "CartPanel/CheckoutPage",
+        "issue": "Coupon GILDED10 entered in cart but 'FLAT99 applied' shown on checkout - auto-coupon overrides manual entry, unclear if GILDED10 is actually applied",
+        "selector": "coupon-input",
+        "priority": "LOW"
+      },
+      {
+        "component": "CheckoutPage",
+        "issue": "Missing data-testid='proceed-to-checkout' on Proceed to Checkout button (found by text instead)",
+        "selector": "button:has-text('Proceed to Checkout')",
+        "priority": "LOW"
+      }
+    ],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_report_links": [],
+  "action_items": [
+    "Add data-testid='proceed-to-checkout' to the Proceed to Checkout button in CartPanel",
+    "Verify coupon priority: manual coupons (GILDED10, FIRST50) should override or stack with auto-applied coupons"
+  ],
+  "critical_code_review_comments": [
+    "FoodItemCard uses data-testid={`food-item-${item.id}`} but not data-testid='food-item-card' - minor naming inconsistency",
+    "Missing aria-describedby on DialogContent in FoodItemModal (console warning present)"
+  ],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A", "frontend": "95%"},
+  "seed_data_creation": "None",
+  "retest_needed": false,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "All features tested and working: TopTabs (3 tabs switching correctly), FoodItemCard (image on left), FoodItemModal (nutrition/about tabs), Checkout flow (/checkout route with back button), Special sections (Order Again, Most Ordered, Today's Best), New categories (@ ₹99, Combo for 2 in sidebar), Party & Hall Booking packages, Reserve Table form, Cart with coupon codes. Minor: missing data-testid on checkout button.",
+  "passed_tests": [
+    "TopTabs: 3 tabs (Order Food, Party & Hall Booking, Reserve Table) visible and functional",
+    "Party & Hall Booking tab shows Party Food Packages content",
+    "Reserve Table tab shows Reservations form",
+    "FoodItemCard: image on LEFT side with rounded corners",
+    "Veg/non-veg indicator present on right text area",
+    "Info icon button (data-testid='item-info-{id}') present on all food cards",
+    "FoodItemModal: opens with Nutrition tab showing calories (320 kcal), macros (Protein, Carbs, Fat, Fiber)",
+    "FoodItemModal: has About tab, Add to Cart button",
+    "Checkout navigation: Proceed to Checkout navigates to /checkout",
+    "Checkout page: has back (←) button, shows price breakdown, payment methods",
+    "Special sections: ORDER AGAIN, MOST ORDERED, TODAY'S BEST horizontal scroll sections visible",
+    "@ ₹99 and Combo for 2 categories visible in left sidebar",
+    "Cart: adding items, quantity +/- controls, coupon input all work"
+  ]
+}

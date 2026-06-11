@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { ShoppingCart, ChevronUp, X, Minus, Plus, Tag } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 import { RESTAURANT_INFO } from '../data/menuData';
@@ -15,6 +16,7 @@ export default function MobileCartBar() {
     updateQty, removeItem, applyCoupon, removeCoupon,
   } = useCart();
 
+  const navigate = useNavigate();
   const [expanded, setExpanded] = useState(false);
   const [couponInput, setCouponInput] = useState('');
   const [couponMsg, setCouponMsg] = useState(null);
@@ -141,7 +143,11 @@ export default function MobileCartBar() {
           <button onClick={handleWhatsApp} className="flex items-center gap-1.5 bg-green-500 text-white px-3 py-2 rounded-xl text-xs font-bold hover:bg-green-600 transition-colors whitespace-nowrap" data-testid="mobile-whatsapp-order-btn">
             <WhatsAppIcon /> Order
           </button>
-          <button className="bg-white text-rose-600 px-4 py-2 rounded-xl text-xs font-extrabold hover:bg-rose-50 transition-colors whitespace-nowrap" data-testid="mobile-checkout-btn">
+          <button
+            onClick={() => navigate('/checkout')}
+            className="bg-white text-rose-600 px-4 py-2 rounded-xl text-xs font-extrabold hover:bg-rose-50 transition-colors whitespace-nowrap"
+            data-testid="mobile-checkout-btn"
+          >
             Checkout
           </button>
         </div>

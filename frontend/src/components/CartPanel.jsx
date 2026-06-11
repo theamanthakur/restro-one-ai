@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { ShoppingCart, X, Minus, Plus, Tag, Truck, Info, ChevronUp, ChevronDown } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 import { RESTAURANT_INFO } from '../data/menuData';
@@ -15,6 +16,7 @@ export default function CartPanel({ onBrowseMenu }) {
     updateQty, removeItem, applyCoupon, removeCoupon,
   } = useCart();
 
+  const navigate = useNavigate();
   const [couponInput, setCouponInput] = useState('');
   const [couponMsg, setCouponMsg] = useState(null);
   const [showBreakdown, setShowBreakdown] = useState(true);
@@ -221,6 +223,7 @@ export default function CartPanel({ onBrowseMenu }) {
             Order via WhatsApp
           </button>
           <button
+            onClick={() => navigate('/checkout')}
             className="w-full py-3 bg-rose-600 text-white rounded-xl font-bold text-sm hover:bg-rose-700 transition-all shadow-sm"
             data-testid="checkout-btn"
           >

@@ -1,8 +1,8 @@
 import React, { useRef, useEffect } from 'react';
-import { ThumbsUp, Flame, UtensilsCrossed, ChefHat, Soup, Sandwich, Cookie, GlassWater, Coffee, IceCream2, Users } from 'lucide-react';
+import { ThumbsUp, Flame, UtensilsCrossed, ChefHat, Soup, Sandwich, Cookie, GlassWater, Coffee, IceCream2, Users, Tag, Heart } from 'lucide-react';
 import { CATEGORIES } from '../data/menuData';
 
-const ICON_MAP = { ThumbsUp, Flame, UtensilsCrossed, ChefHat, Soup, Sandwich, Cookie, GlassWater, Coffee, IceCream2, Users };
+const ICON_MAP = { ThumbsUp, Flame, UtensilsCrossed, ChefHat, Soup, Sandwich, Cookie, GlassWater, Coffee, IceCream2, Users, Tag, Heart };
 
 export default function CategoryNav({ activeCategory, onCategoryClick }) {
   const mobileRef = useRef(null);
@@ -51,7 +51,7 @@ export default function CategoryNav({ activeCategory, onCategoryClick }) {
 
       {/* Mobile Tab Bar */}
       <div
-        className="lg:hidden sticky top-0 z-30 bg-white border-b border-stone-100 shadow-sm"
+        className="lg:hidden sticky top-[52px] z-30 bg-white border-b border-stone-100 shadow-sm"
         data-testid="mobile-category-tabs"
       >
         <div
